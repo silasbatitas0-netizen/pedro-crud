@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@400;700&display=swap');
+
+body {
+    background-color: #1a0000;
+    color: white;
+    font-family: 'Teko', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(255, 0, 0, 0.15) 0%, transparent 70%);
+    z-index: -1;
+}
+
+.container { width: 95%; max-width: 1200px; text-align: center; }
+
+.main-title { font-size: 3.5rem; margin-bottom: 20px; }
+.highlight { color: #ff0000; text-shadow: 0 0 15px #ff0000; }
+
+.builder-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.control-box {
+    background: rgba(40, 0, 0, 0.8);
+    border: 2px solid #550000;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    text-align: left;
+}
+
+.control-box label { display: block; font-size: 1.4rem; margin-bottom: 5px; color: #ff9999; }
+
+.control-box input {
+    width: 100%;
+    background: #000;
+    border: 1px solid #770000;
+    color: white;
+    padding: 8px;
+    margin-bottom: 10px;
+    font-family: inherit;
+    outline: none;
+}
+
+.btn-group { display: flex; gap: 10px; }
+
+.btn-save, .btn-edit {
+    flex: 1;
+    cursor: pointer;
+    border: none;
+    padding: 8px;
+    font-family: 'Teko', sans-serif;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-save { background: #990000; color: white; }
+.btn-save:hover { background: #ff0000; box-shadow: 0 0 10px #ff0000; }
+
+.btn-edit { background: #444; color: #ccc; }
+.btn-edit:hover { background: #666; }
+
+.center-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* MOLDURA CORRIGIDA */
+.atleta-frame {
+    position: relative;
+    border: 3px solid #ff0000;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+    background: radial-gradient(circle, rgba(100, 0, 0, 0.3) 0%, rgba(20, 0, 0, 0.6) 100%);
+    
+    width: 280px;      
+    height: 420px;     
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: flex-end; 
+    
+    padding: 60px 10px 10px 10px; 
+    margin: 0 auto;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+#atleta-img { 
+    max-height: 100%; 
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain; 
+    z-index: 1;
+    display: block;
+}
+
+.hud-box {
+    position: absolute;
+    top: 15px; 
+    background: rgba(255, 0, 0, 0.8);
+    color: white;
+    padding: 4px 8px;
+    font-size: 0.9rem;
+    border: 1px solid white;
+    z-index: 10;
+    min-width: 80px;
+    text-align: center;
+    display: none;
+}
+
+.info-left { left: 10px; }
+.info-right { right: 10px; }
+
+
+
+.relatorio-container {
+    background: rgba(0, 0, 0, 0.95);
+    border: 2px solid #ff0000;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.7);
+    padding: 20px;
+    width: 100%;
+    max-width: 450px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.relatorio-title {
+    color: #ff0000;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #550000;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.relatorio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    text-align: left;
+    font-size: 1.3rem;
+    color: #eee;
+    margin-bottom: 20px;
+}
+
+.relatorio-item strong {
+    color: #ff4444;
+    text-transform: uppercase;
+}
+
+.btn-recomecar {
+    background: #ffffff;
+    color: #ff0000;
+    border: none;
+    padding: 12px;
+    font-family: 'Teko', sans-serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    text-transform: uppercase;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.btn-recomecar:hover {
+    background: #ff0000;
+    color: #fff;
+    box-shadow: 0 0 15px #ff0000;
+}
+
+
+
+.final-button {
+    background: #ff0000;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 2rem;
+    font-family: 'Teko', sans-serif;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff0000;
+    transition: 0.3s;
+}
+
+.final-button:hover {
+    background: #fff;
+    color: #ff0000;
+}
+
+.btn-save:disabled {
+    background: #333 !important;
+    box-shadow: none !important;
+    color: #777 !important;
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treino do Dia</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="main-title">TREINO DO <span class="highlight">DIA</span></h1>
+
+        <div class="builder-layout">
+            
+            <div class="column">
+                <div class="control-box">
+                    <label>Tipo de Treino:</label>
+                    <input type="text" id="input-s11" placeholder="Tiro,Regenerativo,Longão...">
+                    <div class="btn-group">
+                        <button class="btn-save" onclick="proximaEtapa(1)">Salvar</button>
+                        <button class="btn-edit" onclick="voltarEtapa(1)">Editar</button>
+                    </div>
+                </div>
+
+                <div class="control-box">
+                    <label>Quantidade de Km:</label>
+                    <input type="text" id="input-s22" placeholder="5,10,15,20...">
+                    <div class="btn-group">
+                        <button class="btn-save" onclick="proximaEtapa(2)">Salvar</button>
+                        <button class="btn-edit" onclick="voltarEtapa(2)">Editar</button>
+                    </div>
+                </div>
+
+                <div class="control-box">
+                    <label>Óculos de Corrida:</label>
+                    <input type="text" id="input-s33" placeholder="Ex: Oakley,Oxer...">
+                    <div class="btn-group">
+                        <button class="btn-save" onclick="proximaEtapa(3)">Salvar</button>
+                        <button class="btn-edit" onclick="voltarEtapa(3)">Editar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="center-display">
+                
+                <div id="relatorio-final" class="relatorio-container" style="display: none;">
+                    <h2 class="relatorio-title">RELATÓRIO DE PERFORMANCE</h2>
+                    <div class="relatorio-grid">
+                        <div class="relatorio-item"><strong>Treino:</strong> <span id="resumo-treino"></span></div>
+                        <div class="relatorio-item"><strong>Distância:</strong> <span id="resumo-km"></span></div>
+                        <div class="relatorio-item"><strong>Óculos:</strong> <span id="resumo-oculos"></span></div>
+                        <div class="relatorio-item"><strong>Relógio:</strong> <span id="resumo-relogio"></span></div>
+                        <div class="relatorio-item"><strong>Tênis:</strong> <span id="resumo-tenis"></span></div>
+                        <div class="relatorio-item"><strong>Hidratação:</strong> <span id="resumo-agua"></span></div>
+                    </div>
+                    <button class="btn-recomecar" onclick="recomecar()">RECOMEÇAR TREINO</button>
+                </div>
+
+                <div class="atleta-frame">
+                    <div id="display-km" class="hud-box info-left"></div>
+                    <div id="display-treino" class="hud-box info-right"></div>
+                    <img src="assets/s11.png" alt="Atleta" id="atleta-img">
+                </div>
+
+                <button id="btn-finalizar" class="final-button" onclick="finalizar()">FINALIZAR TAREFA</button>
+            </div>
+
+            <div class="column">
+                <div class="control-box">
+                    <label>Relógio Digital:</label>
+                    <input type="text" id="input-s44" placeholder="Casio,Timex,Skmei...">
+                    <div class="btn-group">
+                        <button class="btn-save" onclick="proximaEtapa(4)">Salvar</button>
+                        <button class="btn-edit" onclick="voltarEtapa(4)">Editar</button>
+                    </div>
+                </div>
+
+                <div class="control-box">
+                    <label>Tênis de Corrida:</label>
+                    <input type="text" id="input-s55" placeholder="Nike,Adidas,Olympikus...">
+                    <div class="btn-group">
+                        <button class="btn-save" onclick="proximaEtapa(5)">Salvar</button>
+                        <button class="btn-edit" onclick="voltarEtapa(5)">Editar</button>
+                    </div>
+                </div>
+
+                <div class="control-box">
+                    <label>Garrafa de Água:</label>
+                    <input type="text" id="input-s66" placeholder="Capacidade...">
+                    <div class="btn-group">
+                        <button class="btn-save" onclick="proximaEtapa(6)">Salvar</button>
+                        <button class="btn-edit" onclick="voltarEtapa(6)">Editar</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
